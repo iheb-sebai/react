@@ -3,11 +3,13 @@
   "version": "0.0.0",
   "private": "true",
   "license": "MIT",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
-    "build:frontend:local": "cross-env NODE_ENV=development webpack --config webpack.config.frontend.js",
-    "build:frontend": "cross-env NODE_ENV=production webpack --config webpack.config.frontend.js",
-    "build": "yarn build:frontend"
+    "build:frontend:local": "node init && cross-env NODE_ENV=development webpack --config webpack.config.frontend.js",
+    "build:frontend": "node init && cross-env NODE_ENV=production webpack --config webpack.config.frontend.js",
+    "build": "node init && yarn build:frontend"
   },
   "devDependencies": {
     "buffer": "^6.0.3",

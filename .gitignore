@@ -20,7 +20,6 @@ chrome-user-data
 *.sublime-workspace
 .idea
 *.iml
-.vscode
 *.swp
 *.swo
 
@@ -37,3 +36,7 @@ packages/react-devtools-fusebox/dist
 packages/react-devtools-inline/dist
 packages/react-devtools-shell/dist
 packages/react-devtools-timeline/dist
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
